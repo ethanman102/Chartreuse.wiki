@@ -13,3 +13,5 @@
 - UI is good-looking, easy to read, easy to navigate, easy to understand
 - Teammates are using Git + GitHub often and effecting according to the [tool requirements](https://uofa-cmput404.github.io/general/project.html#tool-use-requirements)
 
+**[Planning Diagrams for Part 1](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Project-Part-1-Diagrams)**
+
