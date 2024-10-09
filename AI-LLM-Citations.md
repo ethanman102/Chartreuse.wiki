@@ -1,5 +1,3 @@
-# AI/LLM Citations
-
 #### Citation 1
 Generated a response uing OpenAI, ChatGPT using the prompt "How to set up Django auth?"
 The response was used in chartreuse/api_handling/users.py to help set up Django auth on lines _ to _.
