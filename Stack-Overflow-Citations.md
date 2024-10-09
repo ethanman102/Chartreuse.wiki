@@ -14,7 +14,7 @@ This citation helped us understand how to get the parameters from a PUT request 
 From https://stackoverflow.com/questions/68595593/how-to-base64-encode-an-image-from-url-rather-than-file, Downloaded on 2024-09-30
 This citation helped us understand how to base64 encode an image from a URL in Python. This was used in chartreuse/api_handling/images.py to base64 encode an image from a URL on lines _ to _.
 
-### Citation 5
+#### Citation 5
 From https://stackoverflow.com/questions/23154525/django-generic-detail-view-must-be-called-with-either-an-object-pk-or-a-slug#:~:text=But%20as%20addition,%20issue%20Generic%20detail by Alex downloaded 2024-10-02
 This citation helped us to understand the generic detail view being unable to retrieve a user due to a lack of pk specified directly in the Model class. Alex's response helped us to understand to override get_object()
 From the detail view. Used on lines _ to _.
