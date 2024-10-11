@@ -33,6 +33,9 @@ Used https://www.django-rest-framework.org/api-guide/viewsets/#example_3 to unde
 #### Citation 10
 Used https://www.linkedin.com/pulse/creating-api-documentation-django-swagger-atomixweb-15twf/ to understand how to create API documentation in Django. This was used in chartreuse/api_handling/users.py and chartreuse/api_handling/likes.py to create API documentation on lines _ to _.
 
+#### Citation 11
+Used https://docs.djangoproject.com/en/5.1/ref/templates/language/#:~:text=If%20you%20use%20%7B%25%20extends,your%20base%20templates%20are%20better. to understand how to do template inheritance in a Django project with base.html and homepage.html and error.html. 2024-10-11.
+
 # General Knowledge Citations  
 We additionally used the following resources for gaining general knowledge about Django and REST Framework:
 * https://www.rootstrap.com/blog/automating-django-rest-apis-documentation-made-easy-with-drf-spectacular-part-2
