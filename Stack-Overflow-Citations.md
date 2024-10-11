@@ -18,3 +18,7 @@ This citation helped us understand how to base64 encode an image from a URL in P
 From https://stackoverflow.com/questions/23154525/django-generic-detail-view-must-be-called-with-either-an-object-pk-or-a-slug#:~:text=But%20as%20addition,%20issue%20Generic%20detail by Alex downloaded 2024-10-02
 This citation helped us to understand the generic detail view being unable to retrieve a user due to a lack of pk specified directly in the Model class. Alex's response helped us to understand to override get_object()
 From the detail view. Used on lines _ to _.
+
+#### Citation 6
+From https://stackoverflow.com/a/31768501
+This helped us understand where to put the navigation bar elements in base.html. 
