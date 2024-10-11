@@ -19,6 +19,9 @@ This https://getbootstrap.com/docs/5.3/getting-started/introduction/ helped step
 #### Citation 3
 Used Bootstrap Documentation https://getbootstrap.com/docs/5.0/components/navs-tabs/ for tabs and nav bars to construct a tab navaigation bar in chartreuse/templates/profile.html using one of their examples on lines _ to _.  
 
+#### Citation 4
+Used Bootstrap Documentation (https://getbootstrap.com/docs/5.3/components/navbar/#image) for using images in the navigation bar in base.html. 2024-10-10
+
 ## Other Citations
 #### Citation 1
 This https://www.w3schools.com/python/python_json.asp helped with figuring out how to put a string into a JSON object. 
