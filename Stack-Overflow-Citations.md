@@ -20,5 +20,7 @@ This citation helped us to understand the generic detail view being unable to re
 From the detail view. Used on lines _ to _.
 
 #### Citation 6
-From https://stackoverflow.com/a/31768501
-This helped us understand where to put the navigation bar elements in base.html. 
+From https://stackoverflow.com/a/31768501 by Al Amin Chayan on 2015-08-02, for understanding understand where to put the navigation bar elements in base.html. 
+
+#### Citation 7
+From https://stackoverflow.com/a/57048315 by bilard, 2019-07-15, on loading static css files into an html page 
