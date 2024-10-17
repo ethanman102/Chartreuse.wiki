@@ -32,3 +32,12 @@ This https://www.geeksforgeeks.org/how-to-open-an-image-from-the-url-in-pil/ hel
 
 #### Citation 3
 Used this YouTube Video https://www.youtube.com/watch?v=dXkmPAnqnTE (Posted August 27, 2020) to learn how to use different generic views (specifically Detail View) and learn the theory of thing's it overrides. Used on lines _ to _ on chartreuse/views.py.
+
+#### Citation 4
+Referred to this forum post https://talk.commonmark.org/t/beyond-markdown/2787 (Posted April 2018) to understand what CommonMark is and its differences from Markdown. Used for post-view.py, views.py, add_post.html, and homepage.html. 2024-10-16
+
+#### Citation 5
+Used this python library to add CommonMark to the project: https://pypi.org/project/commonmark/. 2024-10-16.
+
+#### Citation 6
+Used this python library to render CommonMark and use templates for the Django project: https://pypi.org/project/django-markwhat/. 2024-10-16. 
