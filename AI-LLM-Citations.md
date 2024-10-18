@@ -14,4 +14,7 @@ We also used these generated responses in chartreuse/api_handling/users.py to ad
 Generated a response using OpenAI, ChatGPT using the prompt "How to use the filter method to find users who exist in both the followers and following lists". The response was used in chartreuse/api_handling/friends.py to find the mutual followers/friends of a particular author.
 
 #### Citation 5
-Asked ChatGPT "how to put header at the top of a div container". I used the part of ChatGPT's response to add margin:0 in the div's css code in error_style.css. 2024-10-10
+Asked ChatGPT "how to put header at the top of a div container". I used the part of ChatGPT's response to add margin:0 in the div's css code in error_style.css. 2024-10-10.
+
+#### Citation 6
+Asked ChatGPT "how can I use this link to import the commonmark js package to my project? https://unpkg.com/commonmark@0.29.3/dist/commonmark.js", which was used to import commonmark.js in test.html (will be added to other html pages as per User Stories require). 2024-10-17. 
