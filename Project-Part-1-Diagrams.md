@@ -6,4 +6,15 @@ Project's Colour Scheme
 ![Colour Palette](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/documentation/colour%20palette.jpg)
 
 UI Design for Part 1
- ![Project Part 1 UI Design](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/documentation/404%20UI.png)
+![Project Part 1 UI Design](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/documentation/404%20UI.png)
+
+## Icons
+Browser Tab icon (favico.png) <br>
+![favico.png](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/chartreuse/static/favico.png)
+
+### Navigation Icons --> located in chartreuse/static/css/icons
+![Homepage](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/chartreuse/static/css/icons/home.svg)
+![Logout](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/chartreuse/static/css/icons/logout.svg)
+![Add Post](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/chartreuse/static/css/icons/make_post.svg)
+![Profile Page](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/chartreuse/static/css/icons/profile.svg)
+![Account Settings](https://github.com/uofa-cmput404/f24-project-chartreuse/blob/development/chartreuse/static/css/icons/settings.svg)
