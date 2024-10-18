@@ -1,5 +1,5 @@
 # Planning Documents
-The following pages houses planning that the team did while developing the project
+The following page shows the planning and design work the team did while developing the project. Icons are borrowed from Bootstrap.
 
 ## Design
 Project's Colour Scheme 
