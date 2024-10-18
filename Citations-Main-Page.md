@@ -37,7 +37,4 @@ Used this YouTube Video https://www.youtube.com/watch?v=dXkmPAnqnTE (Posted Augu
 Referred to this forum post https://talk.commonmark.org/t/beyond-markdown/2787 (Posted April 2018) to understand what CommonMark is and its differences from Markdown. Used for post-view.py, views.py, add_post.html, and homepage.html. 2024-10-16
 
 #### Citation 5
-Used this python library to add CommonMark to the project: https://pypi.org/project/commonmark/. 2024-10-16.
-
-#### Citation 6
-Used this python library to render CommonMark and use templates for the Django project: https://pypi.org/project/django-markwhat/. 2024-10-16. 
+Used https://github.com/commonmark/commonmark.js, which is a commonmark JS package. Used to parse and render CommonMark for the project. 2024-10-17.
