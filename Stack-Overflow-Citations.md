@@ -23,4 +23,10 @@ From the detail view. Used on lines _ to _.
 From https://stackoverflow.com/a/31768501 by Al Amin Chayan on 2015-08-02, for understanding understand where to put the navigation bar elements in base.html. 
 
 #### Citation 7
-From https://stackoverflow.com/a/57048315 by bilard, 2019-07-15, on loading static css files into an html page 
+From https://stackoverflow.com/a/57048315 by bilard, 2019-07-15, on loading static css files into an html page.
+
+#### Citation 8 
+From https://stackoverflow.com/a/45704196 by Michael Horn, 2017-08-16, to import commonmark.js using a unpkg link instead of local imports. Used on test.html as of writing this. 2024-10-17. 
+
+#### Citation 9
+From https://stackoverflow.com/a/72519712 by Quentin, 2022-06-06, to import commonmark.js using a unpkg link instead of local imports. Used on test.html as of writing this. 2024-10-17.
