@@ -1,14 +1,14 @@
 #### Citation 1
 Generated a response uing OpenAI, ChatGPT using the prompt "How to set up Django auth?"
-The response was used in chartreuse/api_handling/users.py to help set up Django auth on lines _ to _.
+The response was used in chartreuse/api_handling/users.py to help set up Django auth.
 
 #### Citation 2
 Generated a response using OpenAI, ChatGPT using the prompt "How to validate passwords in Django?"
-The response was used in chartreuse/api_handling/users.py to help validate passwords in Django on lines _ to _.
+The response was used in chartreuse/api_handling/users.py to help validate passwords in Django.
 
 #### Citation 3
-Generated a response using OpenAI, ChatGPT using the prompt "How to use swagger api documentation in Django?" and "How to create documentation using swagger to add additional information to the API, like a description, response, parameters, etc?" These responses were used in chartreuse/urls.py and chartreuse_admin/settings.py and chartreuse_admin/urls.py to set up the swagger routes on lines _ to _.
-We also used these generated responses in chartreuse/api_handling/users.py to add additional information to the API on lines _ to _.
+Generated a response using OpenAI, ChatGPT using the prompt "How to use swagger api documentation in Django?" and "How to create documentation using swagger to add additional information to the API, like a description, response, parameters, etc?" These responses were used in chartreuse/urls.py and chartreuse_admin/settings.py and chartreuse_admin/urls.py to set up the swagger routes.
+We also used these generated responses in chartreuse/api_handling/users.py to add additional information to the API.
 
 #### Citation 4
 Generated a response using OpenAI, ChatGPT using the prompt "How to use the filter method to find users who exist in both the followers and following lists". The response was used in chartreuse/api_handling/friends.py to find the mutual followers/friends of a particular author.
