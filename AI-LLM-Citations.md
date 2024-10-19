@@ -18,3 +18,9 @@ Asked ChatGPT "how to put header at the top of a div container". I used the part
 
 #### Citation 6
 Asked ChatGPT "how can I use this link to import the commonmark js package to my project? https://unpkg.com/commonmark@0.29.3/dist/commonmark.js", which was used to import commonmark.js in test.html (will be added to other html pages as per User Stories require). 2024-10-17. 
+
+#### Citation 7
+Generated a response using OpenAI, ChatGPT using the prompt "How do I get the image that the user uploaded for the post in an HTML form?" This was used to get the image that a user uploaded for a post.
+
+#### Citation 8
+Generated a response using OpenAI, ChatGPT using the prompt "POST /chartreuse/homepage/authors/https%3A%2F%2Ff24-project-chartreuse-b4b2bcc83d87.herokuapp.com%2Fauthors%2F6/posts/https%3A%2F%2Ff24-project-chartreuse-b4b2bcc83d87.herokuapp.com%2Fauthors%2F5%2Fposts%2F1/like-post HTTP/1.1" 403 2549" This response was used to add a method in JavaScript called `getCookie` that gets the csrftoken from the sites cookies.
