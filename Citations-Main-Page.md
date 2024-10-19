@@ -17,7 +17,7 @@ This https://getbootstrap.com/docs/5.3/getting-started/introduction/ helped step
 This https://getbootstrap.com/docs/5.3/getting-started/introduction/ helped step up bootstrap for the project. This was used in chartreuse/templates/base.html and the resulting CSS and HTML files that will be made for the site
 
 #### Citation 3
-Used Bootstrap Documentation https://getbootstrap.com/docs/5.0/components/navs-tabs/ for tabs and nav bars to construct a tab navaigation bar in chartreuse/templates/profile.html using one of their examples on lines _ to _.  
+Used Bootstrap Documentation https://getbootstrap.com/docs/5.0/components/navs-tabs/ for tabs and nav bars to construct a tab navaigation bar in chartreuse/templates/profile.html using one of their examples.
 
 #### Citation 4
 Used Bootstrap Documentation (https://getbootstrap.com/docs/5.3/components/navbar/#image) for using images in the navigation bar in base.html. 2024-10-10
@@ -25,13 +25,13 @@ Used Bootstrap Documentation (https://getbootstrap.com/docs/5.3/components/navba
 ## Other Citations
 #### Citation 1
 This https://www.w3schools.com/python/python_json.asp helped with figuring out how to put a string into a JSON object. 
-This was used in chartreuse/api_handling/users.py to convert a string into a JSON object on lines _ to _.
+This was used in chartreuse/api_handling/users.py to convert a string into a JSON object.
 
 #### Citation 2
-This https://www.geeksforgeeks.org/how-to-open-an-image-from-the-url-in-pil/ helped with understanding how to open an image from a URL in PIL. This was used in chartreuse/api_handling/users.py to open an image from a URL on lines _ to _.
+This https://www.geeksforgeeks.org/how-to-open-an-image-from-the-url-in-pil/ helped with understanding how to open an image from a URL in PIL. This was used in chartreuse/api_handling/users.py to open an image from a URL.
 
 #### Citation 3
-Used this YouTube Video https://www.youtube.com/watch?v=dXkmPAnqnTE (Posted August 27, 2020) to learn how to use different generic views (specifically Detail View) and learn the theory of thing's it overrides. Used on lines _ to _ on chartreuse/views.py.
+Used this YouTube Video https://www.youtube.com/watch?v=dXkmPAnqnTE (Posted August 27, 2020) to learn how to use different generic views (specifically Detail View) and learn the theory of thing's it overrides. Used in chartreuse/views.py.
 
 #### Citation 4
 Used https://www.youtube.com/watch?v=hA_VxnxCHbo&t=570s Youtube video by the user: The Dumbfolds (Accessed October 7, 2024) For helping how to write Django views tests and testing their logic. This idea was used in test_project_views.py for the whole document.
