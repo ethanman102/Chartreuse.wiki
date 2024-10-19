@@ -1,19 +1,18 @@
 # Django- and REST Framework-related Citations
 #### Citation 1
-This https://docs.djangoproject.com/en/5.1/topics/pagination/ helped us to understand how to paginate objects in Django. This was used in chartreuse/api_handling/users.py to paginate the users on lines _ to _.
+This https://docs.djangoproject.com/en/5.1/topics/pagination/ helped us to understand how to paginate objects in Django. This was used in chartreuse/api_handling/users.py to paginate the users.
 
 #### Citation 2
 * https://docs.djangoproject.com/en/5.1/topics/testing/overview/
 * https://docs.djangoproject.com/en/5.1/topics/testing/tools/#overview-and-a-quick-example
 <br>
-These sources helped us to understand how to write tests in Django. This was used in chartreuse/tests.py to write tests for the User model on lines _ to _.
+These sources helped us to understand how to write tests in Django. This was used in chartreuse/tests.py to write tests for the User model.
 
 #### Citation 3
-This https://docs.djangoproject.com/en/3.2/_modules/django/contrib/auth/password_validation/ helped us to understand how to validate passwords in Django. This was used in chartreuse/api_handling/users.py to validate passwords on lines _ to _.
+This https://docs.djangoproject.com/en/3.2/_modules/django/contrib/auth/password_validation/ helped us to understand how to validate passwords in Django. This was used in chartreuse/api_handling/users.py to validate passwords.
 
 #### Citation 4
-This https://docs.djangoproject.com/en/5.1/ref/models/fields/#choices helped us to understand how to use choices in Django models. This was used in chartreuse/models.py to use choices in the User model on lines _ to _.
-
+This https://docs.djangoproject.com/en/5.1/ref/models/fields/#choices helped us to understand how to use choices in Django models. This was used in chartreuse/models.py to use choices in the User model.
 #### Citation 5
 https://medium.com/@katheller/how-to-use-get-object-in-drf-generics-views-examples-a7b879ff2d50#:~:text=In%20Django%20REST%20Framework%2C%20if%20you%20override%20the,expected%20because%20any%20permission%20was%20taken%20into%20consideration. (Author Katarzyna Antonik-Heller May 19,2023) To learn how to override get_object
 
@@ -21,17 +20,17 @@ https://medium.com/@katheller/how-to-use-get-object-in-drf-generics-views-exampl
 This https://www.geeksforgeeks.org/user-authentication-system-using-django/ helped with understanding how to set up user authentication in Django.
 
 #### Citation 7
-This https://docs.github.com/en/rest/activity?apiVersion=2022-11-28 helped with understanding how to use the GitHub API. This was used in chartreuse/api_handling/github.py to use the GitHub API on lines _ to _.
+This https://docs.github.com/en/rest/activity?apiVersion=2022-11-28 helped with understanding how to use the GitHub API. This was used in chartreuse/api_handling/github.py to use the GitHub API.
 
 #### Citation 8
 Used https://www.linkedin.com/pulse/creating-api-documentation-django-swagger-atomixweb-15twf/ and
-https://www.515tech.com/post/swagger-for-django-creating-useable-api-documentation to understand how to create API documentation in Django. This was used in chartreuse/urls.py and chartreuse_admin/settings.py and chartreuse_admin/urls.py to create API documentation on lines _ to _.
+https://www.515tech.com/post/swagger-for-django-creating-useable-api-documentation to understand how to create API documentation in Django. This was used in chartreuse/urls.py and chartreuse_admin/settings.py and chartreuse_admin/urls.py to create API documentation.
 
 #### Citation 9
-Used https://www.django-rest-framework.org/api-guide/viewsets/#example_3 to understand how to use viewsets in Django. This was used in chartreuse/api_handling/users.py and chartreuse/api_handling/likes.py to use viewsets on lines _ to _.
+Used https://www.django-rest-framework.org/api-guide/viewsets/#example_3 to understand how to use viewsets in Django. This was used in chartreuse/api_handling/users.py and chartreuse/api_handling/likes.py to use viewsets.
 
 #### Citation 10
-Used https://www.linkedin.com/pulse/creating-api-documentation-django-swagger-atomixweb-15twf/ to understand how to create API documentation in Django. This was used in chartreuse/api_handling/users.py and chartreuse/api_handling/likes.py to create API documentation on lines _ to _.
+Used https://www.linkedin.com/pulse/creating-api-documentation-django-swagger-atomixweb-15twf/ to understand how to create API documentation in Django. This was used in chartreuse/api_handling/users.py and chartreuse/api_handling/likes.py to create API documentation.
 
 #### Citation 11
 Used https://docs.djangoproject.com/en/5.1/ref/templates/language/#:~:text=If%20you%20use%20%7B%25%20extends,your%20base%20templates%20are%20better. to understand how to do template inheritance in a Django project with base.html and homepage.html and error.html. 2024-10-11.
