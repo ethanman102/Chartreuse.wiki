@@ -37,7 +37,7 @@ Used this YouTube Video https://www.youtube.com/watch?v=dXkmPAnqnTE (Posted Augu
 Used https://www.youtube.com/watch?v=hA_VxnxCHbo&t=570s Youtube video by the user: The Dumbfolds (Accessed October 7, 2024) For helping how to write Django views tests and testing their logic. This idea was used in test_project_views.py for the whole document.
 
 #### Citation 5
-Referred to this forum post https://talk.commonmark.org/t/beyond-markdown/2787 (Posted April 2018) to understand what CommonMark is and its differences from Markdown. Used for post-view.py, views.py, add_post.html, and homepage.html. 2024-10-16
+Referred to this forum post https://talk.commonmark.org/t/beyond-markdown/2787 (Posted April 2018) to understand what CommonMark is and its differences from Markdown. Used for post-view.py, views.py, add_post.html, and homepage.html. 2024-10-16. NOTE: not applicable to Part 1
 
 #### Citation 6
-Used https://github.com/commonmark/commonmark.js, which is a commonmark JS package. Used to parse and render CommonMark for the project. 2024-10-17.
+Used https://github.com/commonmark/commonmark.js, which is a commonmark JS package. Used to parse and render CommonMark for the project. 2024-10-17. NOTE: not applicable to Part 1
