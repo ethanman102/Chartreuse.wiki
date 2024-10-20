@@ -22,6 +22,9 @@ Used Bootstrap Documentation https://getbootstrap.com/docs/5.0/components/navs-t
 #### Citation 4
 Used Bootstrap Documentation (https://getbootstrap.com/docs/5.3/components/navbar/#image) for using images in the navigation bar in base.html. 2024-10-10
 
+#### Citation 5
+Used Bootstrap icons (the ones in their Figma package) to create the icons for our app. This is the link to their website library of them: https://icons.getbootstrap.com/. Colours were changed so they fit our colour scheme. Used throughout Sprint 1: September 9, 2024 to October 20, 2024
+
 ## Other Citations
 #### Citation 1
 This https://www.w3schools.com/python/python_json.asp helped with figuring out how to put a string into a JSON object. 
