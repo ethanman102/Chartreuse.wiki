@@ -44,3 +44,6 @@ Referred to this forum post https://talk.commonmark.org/t/beyond-markdown/2787 (
 
 #### Citation 6
 Used https://github.com/commonmark/commonmark.js, which is a commonmark JS package. Used to parse and render CommonMark for the project. 2024-10-17. NOTE: not applicable to Part 1
+
+#### Citation 7
+Referenced the Heroku lab from class to set up our node: https://uofa-cmput404.github.io/labsignments/heroku.html#phase-two-heroku
