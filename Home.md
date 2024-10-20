@@ -9,11 +9,11 @@ This is a link to our [citations main page](https://github.com/uofa-cmput404/f24
 - [x] Submit the link on eClass.
 
 ### Project Part 1: Halfway Prototype -- Oct. 21, 2024 @ 4PM
-- [ ] 1/2 of user stories are complete (not including the ones marked for *Part 3-5*)
-- [ ] Everything implemented is also documented
-- [ ] Code followed the [code requirements](https://uofa-cmput404.github.io/general/project.html#code-requirements)
-- [ ] UI is good-looking, easy to read, easy to navigate, easy to understand
-- [ ] Teammates are using Git + GitHub often and effecting according to the [tool requirements](https://uofa-cmput404.github.io/general/project.html#tool-use-requirements)
+- [x] 1/2 of user stories are complete (not including the ones marked for *Part 3-5*)
+- [x] Everything implemented is also documented
+- [x] Code followed the [code requirements](https://uofa-cmput404.github.io/general/project.html#code-requirements)
+- [x] UI is good-looking, easy to read, easy to navigate, easy to understand
+- [x] Teammates are using Git + GitHub often and effecting according to the [tool requirements](https://uofa-cmput404.github.io/general/project.html#tool-use-requirements)
 
 **[Planning Diagrams for Part 1](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Project-Part-1-Diagrams)**
 
