@@ -44,3 +44,6 @@ We additionally used the following resources for gaining general knowledge about
 #### Citation 11:
 https://docs.djangoproject.com/en/5.1/ref/templates/builtins/ Accessed: October 6 2024
 Learned how to input a URL tag to use in a form. We initially ran into the issue of form's not working due to the requests loop. This allows us to use the same URL in the loop over and over again. 
+
+#### Citation 12:
+Used https://www.youtube.com/watch?v=hA_VxnxCHbo&t=570s Youtube video by the user: The Dumbfolds (Accessed October 7, 2024) For helping how to write Django views tests and testing their logic. This idea was used in test_project_views.py for the whole document.
