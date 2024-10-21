@@ -47,3 +47,6 @@ Used https://github.com/commonmark/commonmark.js, which is a commonmark JS packa
 
 #### Citation 7
 Referenced the Heroku lab from class to set up our node: https://uofa-cmput404.github.io/labsignments/heroku.html#phase-two-heroku
+
+#### Citation 8
+Referenced the Django lab from class to create HTML pages and setting up Django pages: https://uofa-cmput404.github.io/labsignments/django.html. Used throughout Sprint 1: September 9, 2024 to October 20, 2024 
