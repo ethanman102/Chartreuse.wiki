@@ -30,3 +30,10 @@ From https://stackoverflow.com/a/45704196 by Michael Horn, 2017-08-16, to import
 
 #### Citation 9
 From https://stackoverflow.com/a/72519712 by Quentin, 2022-06-06, to import commonmark.js using a unpkg link instead of local imports. Used on test.html as of writing this. 2024-10-17.
+
+#### Citation 10
+From https://stackoverflow.com/questions/1695183/how-can-i-percent-encode-url-parameters-in-python, answered by Nadia Alramli November 8, 2009. Used to figure out how to percent encode urls with urllibs.
+
+#### Citation 11:
+From https://stackoverflow.com/questions/9932047/html-multiple-name-value-for-an-element Author: Madara's Ghost on March 29, 2012
+This citation helped us to understand how to data inside a form without having to have it inputted into a tetx box. The main issue with needing this approach was found in profile/html where we needed to send the requester and requestee user id's in the request body to be processed for usage. 
