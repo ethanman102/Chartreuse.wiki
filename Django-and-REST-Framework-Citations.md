@@ -40,3 +40,7 @@ We additionally used the following resources for gaining general knowledge about
 * https://www.rootstrap.com/blog/automating-django-rest-apis-documentation-made-easy-with-drf-spectacular-part-2
 * https://drf-spectacular.readthedocs.io/en/latest/
 * https://rohitkrgupta.medium.com/swagger-with-django-made-easy-a-drf-spectacular-explainer-20b18bb4c33c
+
+#### Citation 11:
+https://docs.djangoproject.com/en/5.1/ref/templates/builtins/ Accessed: October 6 2024
+Learned how to input a URL tag to use in a form. We initially ran into the issue of form's not working due to the requests loop. This allows us to use the same URL in the loop over and over again. 
