@@ -17,3 +17,18 @@ This is a link to our [citations main page](https://github.com/uofa-cmput404/f24
 
 **[Planning Diagrams for Part 1](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Project-Part-1-Diagrams)**
 
+### Project Part 2 -- Nov. 4, 2024 @ 4PM
+> All user stories" does not include those marked for ⧟ later project parts.
+- [ ] Almost all ~ 95% of the user stories not marked for ⧟ later project parts. <br>
+
+NOTE: the following points come from the *Excellent* mark scheme on [the project description](https://uofa-cmput404.github.io/general/project.html#project-part-2-centralized-prototype) 
+- [ ] Addressing Feedback: TAs suggestions were implemented, TA approves of implementation set.
+- [ ] User Stories UI: All the user stories are usable using the UI.
+- [ ] User Stories API: All the user stories with a relevant API are usable using the API. Adheres to the specification.
+- [ ] Test Cases: All the of the user stories have tests written and pass those tests.
+- [ ] UI Design: Looks impressive! It's obvious how to do any of the user stories.
+- [ ] Tool use: Use of Git, GitHub issues, etc. is Evidence and Obvious. Commits/merges/PRs are small and frequent. Commit messages are helpful information for teammates. All the teammates are working at the same time, and using GitHub and git to help communicate and improve teamwork. You laugh in the face of merge conflicts! Well organized repository and branches.
+- [ ] Web Service API Documentation: Well documented. Highly detailed. Clear descriptions, has useful example requests and responses from your API for every use of the API for every user story. If using automated documentation generation, there is extra documentation added on top of that.
+- [ ] Standards & Code Style: Adheres to standards, code is well organized and clean. Code is easy to read. Comments add to code readablility when necessary. Code meets Python, JS, HTML and CS style guides. Excellent indentation, naming. Code units only do one thing. It's easy to find the code responsible for handling any of the user stories.
+
+TA Walkthrough: Able to walk through every user story with UI and API. No snags, bugs, last second workarounds, or missing pieces. Code is easily located. Documentation is easily located.
