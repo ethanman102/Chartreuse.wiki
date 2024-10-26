@@ -17,9 +17,11 @@ This is a link to our [citations main page](https://github.com/uofa-cmput404/f24
 
 **[Planning Diagrams for Part 1](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Project-Part-1-Diagrams)**
 
-### Project Part 2 -- Nov. 4, 2024 @ 4PM
+### Project Part 2: Centralized Prototype -- Nov. 4, 2024 @ 4PM
 > All user stories" does not include those marked for ⧟ later project parts.
-- [ ] Almost all ~ 95% of the user stories not marked for ⧟ later project parts. <br>
+- [ ] Almost all ~ 95% of the user stories not marked for ⧟ later project parts.
+- [ ] Create a git tag "part2" in your production branch before 4PM and submit only the link to your tag. <br>
+**Every team member must submit the link to eclass.** <br>
 
 NOTE: the following points come from the *Excellent* mark scheme on [the project description](https://uofa-cmput404.github.io/general/project.html#project-part-2-centralized-prototype) 
 - [ ] Addressing Feedback: TAs suggestions were implemented, TA approves of implementation set.
@@ -32,3 +34,5 @@ NOTE: the following points come from the *Excellent* mark scheme on [the project
 - [ ] Standards & Code Style: Adheres to standards, code is well organized and clean. Code is easy to read. Comments add to code readablility when necessary. Code meets Python, JS, HTML and CS style guides. Excellent indentation, naming. Code units only do one thing. It's easy to find the code responsible for handling any of the user stories.
 
 TA Walkthrough: Able to walk through every user story with UI and API. No snags, bugs, last second workarounds, or missing pieces. Code is easily located. Documentation is easily located.
+
+### Project Part 3: Centralized -- 
