@@ -50,3 +50,9 @@ Referenced the Heroku lab from class to set up our node: https://uofa-cmput404.g
 
 #### Citation 8
 Referenced the Django lab from class to create HTML pages and setting up Django pages: https://uofa-cmput404.github.io/labsignments/django.html. Used throughout Sprint 1: September 9, 2024 to October 20, 2024 
+
+#### Citation 9 
+Referenced the Pelican lab from class for media screen queries in CSS so HTML elements in the project could be resized for smaller screens: https://uofa-cmput404.github.io/labsignments/pelican.html. Used in Sprint 2: October 25, 2024.
+
+#### Citation 10
+Referenced mdn web docs for media queries in CSS, https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries, 2024-10-25. 
