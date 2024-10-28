@@ -24,3 +24,6 @@ Generated a response using OpenAI, ChatGPT using the prompt "How do I get the im
 
 #### Citation 8
 Generated a response using OpenAI, ChatGPT using the prompt "POST /chartreuse/homepage/authors/https%3A%2F%2Ff24-project-chartreuse-b4b2bcc83d87.herokuapp.com%2Fauthors%2F6/posts/https%3A%2F%2Ff24-project-chartreuse-b4b2bcc83d87.herokuapp.com%2Fauthors%2F5%2Fposts%2F1/like-post HTTP/1.1" 403 2549" This response was used to add a method in JavaScript called `getCookie` that gets the csrftoken from the sites cookies.
+
+### Citation 9
+Generated a response using OpenAI, ChatGPT using the prompts: "i have a django user with username and password. im using check_password with my unhashed string password but it always returns false" to which the agent suggested string trimming to verify. Furthermore the result didn't work so it was reprompted with: "im using it for a tyest in which i create the user object" to which chatgpt informed us that in order for the password to be hashed correctly, a user object in a test must be made with create_user. This was utilized in test_settings_functionality.py
