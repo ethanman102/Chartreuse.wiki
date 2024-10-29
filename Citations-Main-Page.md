@@ -43,7 +43,7 @@ Used https://www.youtube.com/watch?v=hA_VxnxCHbo&t=570s Youtube video by the use
 Referred to this forum post https://talk.commonmark.org/t/beyond-markdown/2787 (Posted April 2018) to understand what CommonMark is and its differences from Markdown. Used for post-view.py, views.py, add_post.html, and homepage.html. 2024-10-16. NOTE: not applicable to Part 1
 
 #### Citation 6
-Used https://github.com/commonmark/commonmark.js, which is a commonmark JS package. Used to parse and render CommonMark for the project. 2024-10-17. NOTE: not applicable to Part 1
+Used https://github.com/commonmark/commonmark.js, which is a commonmark JS package. Used to parse and render CommonMark for the project. Code from the repo's README are found in test.html and cm_render.js. 2024-10-17 to 2024-11-01.
 
 #### Citation 7
 Referenced the Heroku lab from class to set up our node: https://uofa-cmput404.github.io/labsignments/heroku.html#phase-two-heroku
