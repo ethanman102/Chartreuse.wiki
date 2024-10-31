@@ -27,3 +27,6 @@ Generated a response using OpenAI, ChatGPT using the prompt "POST /chartreuse/ho
 
 ### Citation 9
 Generated a response using OpenAI, ChatGPT using the prompts: "i have a django user with username and password. im using check_password with my unhashed string password but it always returns false" to which the agent suggested string trimming to verify. Furthermore the result didn't work so it was reprompted with: "im using it for a tyest in which i create the user object" to which chatgpt informed us that in order for the password to be hashed correctly, a user object in a test must be made with create_user. This was utilized in test_settings_functionality.py
+
+### Citation 10
+Asked OpenAI, ChatGPT how I can import an unpkg link (which is a JS module) in an html file for importing commonmark.js in base.html, "how do I import a unpkg link in html?", 2024-10-31.
