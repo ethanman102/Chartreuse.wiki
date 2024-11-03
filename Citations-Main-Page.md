@@ -3,7 +3,7 @@ This page houses the resources we used to build Chartreuse.
 
 The following pages house citations from those specific sources. This separate page is meant to organize the citations and not clutter a single wiki page.
 * [Stack Overflow](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Stack-Overflow-Citations)
-* [AI/LLM ](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/AI-LMM-Citations) 
+* [AI/LLM](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/AI-LLM-Citations) 
 
 The following page contains all the citations related to Django and the Rest Framework because there are many of them.
 * [Django and REST Framework related](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Django-and-REST-Framework-Citations)
