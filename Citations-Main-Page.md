@@ -56,3 +56,6 @@ Referenced the Pelican lab from class for media screen queries in CSS so HTML el
 
 #### Citation 10
 Referenced mdn web docs for media queries in CSS, https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries, 2024-10-25. 
+
+#### Citation 11
+Looked up querySelectorAll() for JS on mdn web docs, https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll, 2024-11-02
