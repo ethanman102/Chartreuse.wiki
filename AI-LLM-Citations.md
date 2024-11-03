@@ -30,3 +30,26 @@ Generated a response using OpenAI, ChatGPT using the prompts: "i have a django u
 
 ### Citation 10
 Asked OpenAI, ChatGPT how I can import an unpkg link (which is a JS module) in an html file for importing commonmark.js in base.html, "how do I import a unpkg link in html?", 2024-10-31.
+
+### Citation 11
+Asked OpenAI, ChatGPT how I can use querySelectorAll() with the current code for rendering commonmark on all posts shown, 2024-11-02,
+```
+var postString = document.querySelectorAll("p.cm_text")
+var markString = postString.textContent;
+
+why can't this JS code access the textContent in the html class element named cm_text?
+```
+```
+var postStrings = document.querySelectorAll("p.cm_text");
+var markStrings = Array.from(postStrings).map(function(post) {
+     return post.textContent;
+});
+
+// Now markStrings is an array of text content from each <p class="cm_text">
+console.log(markStrings);
+
+how can I do this but return a new string for each node in the array?",
+```
+```
+what is .map(function(post)?
+```
