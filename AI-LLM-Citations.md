@@ -56,3 +56,6 @@ what is .map(function(post)?
 
 #### Citation 12 
 Asked OpenAI, ChatGPT how I can resize an img in an html file to be within the margins. Used the first suggestion of `max-width` and `height`, "how can I make an image in html stay within the margins with css", 2024-11-03. 
+
+#### Citation 13
+Asked OpenAI, ChatGPT how I can keep the background image fixed when the user scrolls and be a consistent size between different HTML pages, "in css, how can I make the background image fixed and cover the whole screen space?", 2024-11-06.
