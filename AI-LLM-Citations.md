@@ -59,3 +59,9 @@ Asked OpenAI, ChatGPT how I can resize an img in an html file to be within the m
 
 #### Citation 13
 Asked OpenAI, ChatGPT how I can keep the background image fixed when the user scrolls and be a consistent size between different HTML pages, "in css, how can I make the background image fixed and cover the whole screen space?", 2024-11-06.
+
+#### Citation 14
+Asked OpenAI, ChatGPT about how to keep a button to the right side of the column and used the `ms-auto` solution in profile.html, "how do I keep a button to the right side of a column with bootstrap?", 2024-11-11.
+
+#### Citation 15 
+Asked OpenAI, ChatGPT how to change the colour of a link-primary element in profile.html and profile_page.css, "what is link-primary in bootstrap?" and "how can I override the color in link-primary if I used CDN link to import bootstrap?", 2024-11-11. 
