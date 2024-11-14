@@ -35,4 +35,14 @@ NOTE: the following points come from the *Excellent* mark scheme on [the project
 
 TA Walkthrough: Able to walk through every user story with UI and API. No snags, bugs, last second workarounds, or missing pieces. Code is easily located. Documentation is easily located.
 
-### Project Part 3: Centralized -- 
+### Project Part 3: Centralized -- Nov. 18, 2024 @ 4PM
+- [ ] Everyone on the team must be able to deploy their own *node* (using the same project code) to their Heroku "app" with their own Heroku Postgres database. 
+    - 1 codebase, 1 repo deployed to 6 nodes each on 6 different Heroku servers using 6 different databases, 6 different web servers, at 6 different addresses for 6 different team members.
+- [ ] All nodes must be able coordinating. All user storeis involving mutliple authors must work in both situations: 
+    - All authors on the same node
+    - Authors on different nodes
+- For example: if the user story is "As an author, I want to be able to approve or deny other authors following me, so that I don't get followed by people I don't like." 
+    - This needs to work when the author following is on a different node from the author they are following 
+    - It also needs to work if they're on the same node
+
+**[Icons used in project]
