@@ -67,4 +67,4 @@ Asked OpenAI, ChatGPT about how to keep a button to the right side of the column
 Asked OpenAI, ChatGPT how to change the colour of a link-primary element in profile.html and profile_page.css, "what is link-primary in bootstrap?" and "how can I override the color in link-primary if I used CDN link to import bootstrap?", 2024-11-11. 
 
 #### Citation 16
-Asked OpenAI, ChatGPT how to keep the contents of they html page within the screen (not get cut off). Used the `min-vh-100` solution, "how can I make sure a bootstrap container fits in the screen?", 2024-11-13
+Asked OpenAI, ChatGPT how to keep the contents of they html page within the screen (not get cut off). Used the `min-vh-100` solution in add_post.html, "how can I make sure a bootstrap container fits in the screen?", 2024-11-13
