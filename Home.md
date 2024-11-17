@@ -45,4 +45,7 @@ TA Walkthrough: Able to walk through every user story with UI and API. No snags,
     - This needs to work when the author following is on a different node from the author they are following 
     - It also needs to work if they're on the same node
 
+### Nodes:
+- Bennet: https://chartreuse-node-05d7908f7536.herokuapp.com/
+
 **[Icons on Project](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Icons-on-Project)**
