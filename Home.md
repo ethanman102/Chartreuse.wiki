@@ -47,5 +47,6 @@ TA Walkthrough: Able to walk through every user story with UI and API. No snags,
 
 ### Nodes:
 - Bennet: https://chartreuse-node-05d7908f7536.herokuapp.com/
+- Theresa: https://chartreuse-resa06-0c76a2225d5b.herokuapp.com/
 
 **[Icons on Project](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Icons-on-Project)**
