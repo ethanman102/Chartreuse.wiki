@@ -49,5 +49,8 @@ TA Walkthrough: Able to walk through every user story with UI and API. No snags,
 - Bennet: https://chartreuse-node-05d7908f7536.herokuapp.com/
 - Theresa: https://chartreuse-resa06-0c76a2225d5b.herokuapp.com/
 - Shaan: https://chartreuse-shaan-1f40404e43ba.herokuapp.com/
+- Julia: https://node-2-2d327619faf5.herokuapp.com/
+- Ethan: https://chartreuse-ethan-beb683777562.herokuapp.com/
+- Casper: https://f24-casper-chartreuse-843a8ebe4169.herokuapp.com/
 
 **[Icons on Project](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Icons-on-Project)**
