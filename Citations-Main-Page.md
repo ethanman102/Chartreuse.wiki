@@ -59,3 +59,9 @@ Referenced mdn web docs for media queries in CSS, https://developer.mozilla.org/
 
 #### Citation 11
 Looked up querySelectorAll() for JS on mdn web docs, https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll, 2024-11-02
+
+#### Citation 12
+Used Django's documentation for setting/rendering/displaying times in aa different timezone. Used template tags to render time to MST (in base.html), https://docs.djangoproject.com/en/5.1/topics/i18n/timezones/, 2024-11-20.
+
+#### Citation 13 
+Used Wikipedia to find the correct name for Edmonton's timezone as a *tz database* name, https://en.wikipedia.org/wiki/List_of_tz_database_time_zones, 2024-11-20.
