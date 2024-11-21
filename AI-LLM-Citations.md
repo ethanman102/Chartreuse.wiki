@@ -68,3 +68,15 @@ Asked OpenAI, ChatGPT how to change the colour of a link-primary element in prof
 
 #### Citation 16
 Asked OpenAI, ChatGPT how to keep the contents of they html page within the screen (not get cut off). Used the `min-vh-100` solution in add_post.html, "how can I make sure a bootstrap container fits in the screen?", 2024-11-13
+
+#### Citation 17 
+Asked OpenAI, ChatGPT what the following code means in Bootstrap: 
+```
+<div class="col-3 offset-8">
+
+what does this code in bootstrap mean?
+```
+and also asked "what if I have 1 element in the grid with offset-4 and another with offset-8? What does that look like?" for information about the positioning of the buttons on discover_authors.html, 2024-11-21.
+
+#### Citation 18
+ Asked OpenAI, ChatGPT how I can make a button redirect me to a specific page using JS, "how can I make a button take me to a specific page with JS?" and "it says the function goToPage() is undefined. How do I fix this?", followed the addEventListener solution on discover_authors.html, 2024-11-21.
