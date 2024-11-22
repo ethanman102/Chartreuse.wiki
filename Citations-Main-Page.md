@@ -14,7 +14,7 @@ The following page contains all the citations related to Django and the Rest Fra
 This https://getbootstrap.com/docs/5.3/getting-started/introduction/ helped step up bootstrap for the project. This was used in chartreuse/templates/base.html and the resulting CSS and HTML files that will be made for the site
 
 #### Citation 2
-This https://getbootstrap.com/docs/5.3/getting-started/introduction/ helped step up bootstrap for the project. This was used in chartreuse/templates/base.html and the resulting CSS and HTML files that will be made for the site
+Used Bootstrap Icons (Community) for icons on the site -- edited in Figma, Bootstrap Icons v1.11.0, https://icons.getbootstrap.com/, September to December 2024.
 
 #### Citation 3
 Used Bootstrap Documentation https://getbootstrap.com/docs/5.0/components/navs-tabs/ for tabs and nav bars to construct a tab navaigation bar in chartreuse/templates/profile.html using one of their examples.
