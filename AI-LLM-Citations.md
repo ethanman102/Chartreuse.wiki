@@ -80,3 +80,9 @@ and also asked "what if I have 1 element in the grid with offset-4 and another w
 
 #### Citation 18
  Asked OpenAI, ChatGPT how I can make a button redirect me to a specific page using JS, "how can I make a button take me to a specific page with JS?" and "it says the function goToPage() is undefined. How do I fix this?", followed the addEventListener solution on discover_authors.html, 2024-11-21.
+
+#### Citation 19
+Asked OpenAI, ChatGPT how to make a functional back button with JS for edit-post page, "how to make a back button with JS", 2024-11-21.
+
+#### Citation 20
+Asked OpenAI, ChatGPT how to add a scroll bar to the card element (Bootstrap and HTML) for discover-nodes page, "how do I add a vertical scrollbar to a bootstrap card element?", 2024-11-21. 
