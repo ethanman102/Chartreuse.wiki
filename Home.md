@@ -69,12 +69,12 @@ TA Walkthrough: Able to walk through every user story with UI and API. No snags,
 
 - [ ] Create a git tag "part4" before 4PM and submit only the link to your tag on eClass 
 
-### Project Part 5: Polish 
+### Project Part 5: Polish -- Dec. 2, 2024 @ 4PM
 - [ ] Create a git tag "part5" before 4PM and submit only the link  to your tag on eClass 
 - [ ] Your presentation will be max. 5 minutes.
 - [ ] THEN, you'll have 1-2 minutes for questions 
 
-**Your presentation should focus on**
+#### Your presentation should focus on
 - Important functions 
 --> You won't have time for every function in 5mins, so make sure to cover the most important features 
 - Your UI
