@@ -45,7 +45,7 @@ TA Walkthrough: Able to walk through every user story with UI and API. No snags,
     - This needs to work when the author following is on a different node from the author they are following 
     - It also needs to work if they're on the same node
 
-### Nodes:
+#### Nodes:
 - Bennet: https://chartreuse-node-05d7908f7536.herokuapp.com/
 - Theresa: https://chartreuse-resa06-0c76a2225d5b.herokuapp.com/
 - Shaan: https://chartreuse-shaan-1f40404e43ba.herokuapp.com/
@@ -54,3 +54,31 @@ TA Walkthrough: Able to walk through every user story with UI and API. No snags,
 - Casper: https://f24-casper-chartreuse-843a8ebe4169.herokuapp.com/
 
 **[Icons on Project](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Icons-on-Project)**
+
+### Project Part 4: Federation - Nov. 23, 2024 @ 4PM
+- [ ] Node is at least partially working with nodes from 4 other teams. 
+- [ ] Node must be fully communicating + working with nodes from 2 other teams. 
+---> These count towards the 4
+- [ ] All nodes must be coordinating. All user stories involving multiple authors must work in both situations: 
+- All authors on the same node 
+- Authors on different nodes 
+
+- For example: if the user story is "As an author, I want to be able to approve or deny other authors following me, so that I don't get followed by people I don't like." 
+-- This needs to work when the author following is on a different node from the author they are following 
+-- It also needs to work if they're on the same node. 
+
+- [ ] Create a git tag "part4" before 4PM and submit only the link to your tag on eClass 
+
+### Project Part 5: Polish 
+- [ ] Create a git tag "part5" before 4PM and submit only the link  to your tag on eClass 
+- [ ] Your presentation will be max. 5 minutes.
+- [ ] THEN, you'll have 1-2 minutes for questions 
+
+**Your presentation should focus on**
+- Important functions 
+--> You won't have time for every function in 5mins, so make sure to cover the most important features 
+- Your UI
+--> This is what makes your project different from the other teams, so be sure to show it off
+--> We don't really need to see the Django admin panel
+- Federation 
+--> Walk through your working connection with other team(s)
