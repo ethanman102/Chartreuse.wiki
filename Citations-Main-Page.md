@@ -1,15 +1,13 @@
 # Citations
 This page houses the resources we used to build Chartreuse. There are also citations within the code files (specifically near the actual code we used).
 
-The following pages house citations from those specific sources. This separate page is meant to organize the citations and not clutter a single wiki page.
-* [Stack Overflow](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Stack-Overflow-Citations)
-* [AI/LLM](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/AI-LLM-Citations) 
-
-The following page contains all the citations related to Django and the Rest Framework because there are many of them.
-* [Django and REST Framework related](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Django-and-REST-Framework-Citations)
+The following pages group citations by the common topic. These separate pages organize the citations by not cluttering a single wiki page.
+* [From Stack Overflow](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Stack-Overflow-Citations)
+* [From AI/LLM](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/AI-LLM-Citations) 
+* [About Django and REST Framework related](https://github.com/uofa-cmput404/f24-project-chartreuse/wiki/Django-and-REST-Framework-Citations)
 
 ***
-## Bootstrap-related Citations 
+## Bootstrap-Related Citations 
 #### Citation 1
 This https://getbootstrap.com/docs/5.3/getting-started/introduction/ helped step up bootstrap for the project. This was used in chartreuse/templates/base.html and the resulting CSS and HTML files that will be made for the site
 
